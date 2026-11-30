@@ -38,6 +38,7 @@ html:not(.lv) .vi{display:none!important}
 html.lv .en{display:none!important}
 html.lv .vi{font-style:normal;color:inherit;font-size:1em;font-family:inherit;font-weight:inherit;margin:0}
 .mbg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.mbp{margin:0}.mbp img{width:100%;border:1px solid var(--line);border-radius:6px;display:block}.mbp figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+.ans{display:grid;gap:4px;margin:4px 0 8px}.ans label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);cursor:pointer}.ans input{width:20px;height:20px;accent-color:var(--gold)}.ans textarea{width:100%;border:1px solid var(--line);border-radius:6px;padding:6px 8px;font:14px var(--fb);background:var(--bg);color:var(--ink);resize:vertical}
 footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
 </style></head><body><div class="lang" role="group" aria-label="Language"><button type="button" id="b-en" aria-pressed="true">English</button><button type="button" id="b-vi" aria-pressed="false">Tiếng Việt</button></div>
 <div class="wrap">
@@ -128,16 +129,16 @@ footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
 <section>
   <h2>To confirm at our meeting · 2 December, 12pm (Vietnam) <i class="vi">Cần chốt ở buổi họp 12h ngày 02/12</i></h2>
   <ol class="q">
-    <li>Family photos before or after the first look?<i class="vi">Chụp gia đình trước hay sau first look?</i></li>
-    <li>Keep 1:30pm – 9:30pm, or move to 1pm – 9pm?<i class="vi">Giữ 13:30–21:30 hay đổi 13:00–21:00?</i></li>
-    <li>The party runs to 10pm: extend coverage, or end at 9:30pm?<i class="vi">Tiệc tới 22:00: thêm giờ hay kết thúc 21:30?</i></li>
-    <li>Transportation and meals for our 4 team members<i class="vi">Xe và bữa ăn cho 4 người ekip</i></li>
-    <li>Documentary film or traditional video<i class="vi">Video phóng sự hay truyền thống</i></li>
-    <li>Venue rules: drone, areas we cannot enter<i class="vi">Quy định venue: drone, khu vực không được vào</i></li>
-    <li>Who takes out the rings · any program changes<i class="vi">Ai lấy nhẫn · chương trình có đổi không</i></li>
-    <li>Family and guest photo groups, in order, with one helper to gather each group<i class="vi">Danh sách nhóm chụp gia đình, khách theo thứ tự + 1 người gom nhóm</i></li>
-    <li>Final payment on 28 December: who pays, and where we meet<i class="vi">Thanh toán cuối 28/12: ai trả, gặp ở đâu</i></li>
-    <li>Who receives and approves the files after the wedding<i class="vi">Sau cưới ai nhận và duyệt file</i></li>
+    <li>Family photos before or after the first look?<i class="vi">Chụp gia đình trước hay sau first look?</i><span class="ans"><label><input type="checkbox" id="qc0"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt0" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
+    <li>Keep 1:30pm – 9:30pm, or move to 1pm – 9pm?<i class="vi">Giữ 13:30–21:30 hay đổi 13:00–21:00?</i><span class="ans"><label><input type="checkbox" id="qc1"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt1" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
+    <li>The party runs to 10pm: extend coverage, or end at 9:30pm?<i class="vi">Tiệc tới 22:00: thêm giờ hay kết thúc 21:30?</i><span class="ans"><label><input type="checkbox" id="qc2"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt2" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
+    <li>Transportation and meals for our 4 team members<i class="vi">Xe và bữa ăn cho 4 người ekip</i><span class="ans"><label><input type="checkbox" id="qc3"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt3" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
+    <li>Documentary film or traditional video<i class="vi">Video phóng sự hay truyền thống</i><span class="ans"><label><input type="checkbox" id="qc4"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt4" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
+    <li>Venue rules: drone, areas we cannot enter<i class="vi">Quy định venue: drone, khu vực không được vào</i><span class="ans"><label><input type="checkbox" id="qc5"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt5" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
+    <li>Who takes out the rings · any program changes<i class="vi">Ai lấy nhẫn · chương trình có đổi không</i><span class="ans"><label><input type="checkbox" id="qc6"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt6" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
+    <li>Family and guest photo groups, in order, with one helper to gather each group<i class="vi">Danh sách nhóm chụp gia đình, khách theo thứ tự + 1 người gom nhóm</i><span class="ans"><label><input type="checkbox" id="qc7"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt7" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
+    <li>Final payment on 28 December: who pays, and where we meet<i class="vi">Thanh toán cuối 28/12: ai trả, gặp ở đâu</i><span class="ans"><label><input type="checkbox" id="qc8"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt8" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
+    <li>Who receives and approves the files after the wedding<i class="vi">Sau cưới ai nhận và duyệt file</i><span class="ans"><label><input type="checkbox" id="qc9"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt9" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
   </ol>
 </section>
 
@@ -147,5 +148,12 @@ document.querySelectorAll('.vi').forEach(function(v){var p=v.parentNode;Array.pr
 function set(l){document.documentElement.classList.toggle('lv',l==='vi');document.documentElement.lang=l;document.getElementById('b-en').setAttribute('aria-pressed',l!=='vi');document.getElementById('b-vi').setAttribute('aria-pressed',l==='vi');try{localStorage.setItem('ar-lang',l)}catch(e){}}
 document.getElementById('b-en').onclick=function(){set('en')};document.getElementById('b-vi').onclick=function(){set('vi')};
 var l='en';try{l=localStorage.getItem('ar-lang')||'en'}catch(e){}set(l);
+</script>
+<script>
+(function(){var K='ar-ans',S={};try{S=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+function sv(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+document.querySelectorAll('.ans input,.ans textarea').forEach(function(el){
+ if(el.type==='checkbox'){el.checked=!!S[el.id];el.onchange=function(){S[el.id]=el.checked;sv()}}
+ else{el.value=S[el.id]||'';el.oninput=function(){S[el.id]=el.value;sv()}}});})();
 </script>
 </body></html>
