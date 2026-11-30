@@ -8,20 +8,20 @@
 :root{--bg:#FBF8F3;--paper:#fff;--ink:#2E2A26;--mute:#6E665D;--line:#E6DCCD;--gold:#8A6B41;--soft:#F2E9DA;
 --fh:"Lora",Georgia,serif;--fb:"Be Vietnam Pro",-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--fb);
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 var(--fb);
 padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:760px;margin:0 auto;padding-block:40px 64px;display:grid;gap:20px}
 header{text-align:center;display:grid;gap:8px;margin-bottom:8px}
 .eye{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:500}
-h1{font-family:var(--fh);font-size:clamp(30px,7vw,44px);line-height:1.15;margin:0}
+h1{font-family:var(--fh);font-size:clamp(24px,5.5vw,34px);line-height:1.15;margin:0}
 .sub{color:var(--mute)}
-section{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:22px}
-h2{font-family:var(--fh);font-size:21px;margin:0 0 12px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px}
+h2{font-family:var(--fh);font-size:17px;margin:0 0 12px}
 ul{margin:0;padding-left:20px;display:grid;gap:5px}
 .mute{color:var(--mute)}
 .tl{list-style:none;padding:0 0 0 28px;position:relative;gap:0}
 .tl::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:var(--line)}
-.tl li{position:relative;padding:10px 0;display:grid;grid-template-columns:120px 1fr;gap:4px 14px}
+.tl li{position:relative;padding:7px 0;display:grid;grid-template-columns:120px 1fr;gap:4px 14px}
 .tl li::before{content:"";position:absolute;left:-26px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:2px solid var(--line)}
 .tl li.k::before{background:var(--gold);border-color:var(--soft)}
 .t{font-family:var(--fh);font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums}
@@ -38,7 +38,7 @@ html:not(.lv) .vi{display:none!important}
 html.lv .en{display:none!important}
 html.lv .vi{font-style:normal;color:inherit;font-size:1em;font-family:inherit;font-weight:inherit;margin:0}
 .mbg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.mbp{margin:0}.mbp img{width:100%;border:1px solid var(--line);border-radius:6px;display:block}.mbp figcaption{font-size:13px;color:var(--mute);margin-top:4px}
-.ans{display:grid;gap:4px;margin:4px 0 8px}.ans label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);cursor:pointer}.ans input{width:20px;height:20px;accent-color:var(--gold)}.ans textarea{width:100%;border:1px solid var(--line);border-radius:6px;padding:6px 8px;font:14px var(--fb);background:var(--bg);color:var(--ink);resize:vertical}
+.ans{display:grid;gap:4px;margin:4px 0 8px}.ans label{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mute);cursor:pointer}.ans input{width:18px;height:18px;accent-color:var(--gold)}.ans textarea{width:100%;border:1px solid var(--line);border-radius:6px;padding:6px 8px;font:13px var(--fb);background:var(--bg);color:var(--ink);resize:vertical}
 footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
 </style></head><body><div class="lang" role="group" aria-label="Language"><button type="button" id="b-en" aria-pressed="true">English</button><button type="button" id="b-vi" aria-pressed="false">Tiếng Việt</button></div>
 <div class="wrap">
