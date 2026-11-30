@@ -39,6 +39,30 @@ html.lv .en{display:none!important}
 html.lv .vi{font-style:normal;color:inherit;font-size:1em;font-family:inherit;font-weight:inherit;margin:0}
 .mbg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.mbp{margin:0}.mbp img{width:100%;border:1px solid var(--line);border-radius:6px;display:block}.mbp figcaption{font-size:13px;color:var(--mute);margin-top:4px}
 .ans{display:grid;gap:4px;margin:4px 0 8px}.ans label{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mute);cursor:pointer}.ans input{width:18px;height:18px;accent-color:var(--gold)}.ans textarea{width:100%;border:1px solid var(--line);border-radius:6px;padding:6px 8px;font:13px var(--fb);background:var(--bg);color:var(--ink);resize:vertical}
+
+.wrap{max-width:780px;gap:16px}
+header{gap:10px;margin-bottom:4px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:10px;text-align:left}
+.facts>div{background:var(--paper);padding:12px 14px;display:grid;gap:2px}
+.fl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.facts b{font-family:var(--fh);font-size:16px;color:var(--ink)}
+@media(max-width:600px){.facts{grid-template-columns:1fr 1fr}}
+.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:6px}
+.toc a{font-size:13px;text-decoration:none;color:var(--gold);background:var(--soft);border-radius:999px;padding:4px 12px}
+section{scroll-margin-top:60px}
+h2{display:flex;align-items:center;gap:10px;font-size:17px;margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+h2 .vi{display:inline!important;margin:0}
+html:not(.lv) h2 .vi{display:none!important}
+#lang{background:var(--soft);border-color:transparent}
+#lang ul{gap:6px}
+.kv{grid-template-columns:150px 1fr;gap:10px 16px}
+.kv dt{font-size:13px}
+.q{padding-left:0;list-style:none;counter-reset:q;display:grid;gap:10px}
+.q>li{counter-increment:q;border:1px solid var(--line);border-radius:8px;padding:10px 12px 10px 44px;position:relative;font-weight:500}
+.q>li::before{content:counter(q);position:absolute;left:12px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--gold);font-size:12px;font-weight:700;display:grid;place-items:center}
+.q>li:has(input:checked){background:var(--soft)}
+.q>li:has(input:checked)::before{content:"✓";background:var(--gold);color:#fff}
+.ans{margin:8px 0 0;font-weight:400}
 footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
 </style></head><body><div class="lang" role="group" aria-label="Language"><button type="button" id="b-en" aria-pressed="true">English</button><button type="button" id="b-vi" aria-pressed="false">Tiếng Việt</button></div>
 <div class="wrap">
@@ -47,9 +71,16 @@ footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
   <div class="eye">Nupakachi Wedding × Dolinhanh Bridal</div>
   <h1>Anna &amp; Ronald</h1>
   <div class="sub"><b>Tuesday, 29 December 2026</b> · An Lam Retreats<i class="vi"><b>Thứ Ba, 29/12/2026</b> · An Lam Retreats</i></div>
+<div class="facts">
+  <div><span class="fl">Date<i class="vi">Ngày cưới</i></span><b>29 Dec 2026<i class="vi">29/12/2026</i></b></div>
+  <div><span class="fl">Coverage<i class="vi">Giờ làm</i></span><b>1:30 – 9:30pm<i class="vi">13:30 – 21:30</i></b></div>
+  <div><span class="fl">Team<i class="vi">Ekip</i></span><b>2 photo + 2 video<i class="vi">2 chụp + 2 quay</i></b></div>
+  <div><span class="fl">Meeting<i class="vi">Họp</i></span><b>2 Dec · 12pm VN<i class="vi">12h · 02/12</i></b></div>
+</div>
+<nav class="toc"><a href="#pkg"><span class="en">Package</span><i class="vi">Gói</i></a><a href="#pay"><span class="en">Payment</span><i class="vi">Thanh toán</i></a><a href="#tl"><span class="en">Timeline</span><i class="vi">Timeline</i></a><a href="#mood"><span class="en">Moodboard</span><i class="vi">Moodboard</i></a><a href="#q"><span class="en">To confirm</span><i class="vi">Cần chốt</i></a></nav>
 </header>
 
-<section>
+<section id="pkg">
   <h2>Your package <i class="vi">Gói của bạn</i></h2>
   <dl class="kv">
     <dt>Package <i class="vi">Gói</i></dt><dd>Saigon Wedding Package · Standard</dd>
@@ -60,7 +91,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
   </dl>
 </section>
 
-<section>
+<section id="lang">
   <h2>A note on language <i class="vi">Lưu ý về ngôn ngữ</i></h2>
   <ul>
     <li>Our photo and film team speaks <b>basic English</b> for simple communication only.<i class="vi">Ekip chụp và quay chỉ nói <b>tiếng Anh cơ bản</b>, giao tiếp đơn giản.</i></li>
@@ -70,7 +101,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
   </ul>
 </section>
 
-<section>
+<section id="pay">
   <h2>Payment <i class="vi">Quy trình thanh toán</i></h2>
   <ul class="tl">
     <li class="k"><span class="t">13 Jan 2026<i class="vi">13/01/2026</i></span><span><b>Deposit 50 USD</b> · received ✓<i class="vi"><b>Cọc 50 USD</b> · đã nhận ✓</i></span></li>
@@ -80,7 +111,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
   <p class="mute">Any extra coverage time agreed at our meeting is added to the final payment.<i class="vi">Nếu thêm giờ chụp (chốt ở buổi họp) sẽ cộng vào khoản thanh toán cuối.</i></p>
 </section>
 
-<section>
+<section id="tl">
   <h2>Wedding day timeline <i class="vi">Timeline ngày cưới</i></h2>
   <ul class="tl">
     <li class="k"><span class="t">1:30pm</span><span>Our team arrives at An Lam<i class="vi">Ekip có mặt tại An Lam</i></span></li>
@@ -99,7 +130,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
   <p class="mute">Based on The Story Packer's timeline. We will update it after our meeting on 2 December.<i class="vi">Theo timeline của The Story Packer. Bên mình sẽ cập nhật sau buổi họp 02/12.</i></p>
 </section>
 
-<section>
+<section id="style">
   <h2>Your style notes <i class="vi">Phong cách bạn muốn</i></h2>
   <ul>
     <li><b>Bright, natural, warm colours</b> · no green, yellow-orange or washed-out tones<i class="vi">Màu sáng, tự nhiên, ấm · không ám xanh, vàng cam hay nhạt màu</i></li>
@@ -110,13 +141,13 @@ footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
   </ul>
 </section>
 
-<section>
+<section id="mood">
   <h2>Your moodboard <i class="vi">Moodboard của bạn</i></h2>
   <p class="mute">All 17 pages you sent on 29 November. Tap a page to see it larger.<i class="vi">Đủ 17 trang bạn gửi ngày 29/11. Bấm vào trang để xem lớn.</i></p>
   <div class="mbg"><figure class="mbp"><a href="mb/p01.jpg"><img loading="lazy" src="mb/p01.jpg" alt="Page 1"></a><figcaption><b>1.</b> Cover<i class="vi">Bìa moodboard</i></figcaption></figure><figure class="mbp"><a href="mb/p02.jpg"><img loading="lazy" src="mb/p02.jpg" alt="Page 2"></a><figcaption><b>2.</b> Overall mood: soft, light, airy, documentary · candid, natural movement plus composed poses · bright, warm colour<i class="vi">Tổng thể: nhẹ, sáng, phóng sự · tự nhiên, có chuyển động + vài dáng tạo · màu sáng, ấm</i></figcaption></figure><figure class="mbp"><a href="mb/p03.jpg"><img loading="lazy" src="mb/p03.jpg" alt="Page 3"></a><figcaption><b>3.</b> Stationery<i class="vi">Thiệp, giấy tờ, chi tiết</i></figcaption></figure><figure class="mbp"><a href="mb/p04.jpg"><img loading="lazy" src="mb/p04.jpg" alt="Page 4"></a><figcaption><b>4.</b> Couple during the vows ceremony<i class="vi">Cô dâu chú rể lúc làm lễ</i></figcaption></figure><figure class="mbp"><a href="mb/p05.jpg"><img loading="lazy" src="mb/p05.jpg" alt="Page 5"></a><figcaption><b>5.</b> Couple before and after the ceremony, in different settings: trees, flowers, water, deck, paths<i class="vi">Cô dâu chú rể trước và sau lễ, nhiều góc venue: cây, hoa, nước, sàn gỗ, lối đi</i></figcaption></figure><figure class="mbp"><a href="mb/p06.jpg"><img loading="lazy" src="mb/p06.jpg" alt="Page 6"></a><figcaption><b>6.</b> Portraits<i class="vi">Chân dung riêng</i></figcaption></figure><figure class="mbp"><a href="mb/p07.jpg"><img loading="lazy" src="mb/p07.jpg" alt="Page 7"></a><figcaption><b>7.</b> Family<i class="vi">Gia đình</i></figcaption></figure><figure class="mbp"><a href="mb/p08.jpg"><img loading="lazy" src="mb/p08.jpg" alt="Page 8"></a><figcaption><b>8.</b> Bridal party<i class="vi">Phù dâu, phù rể</i></figcaption></figure><figure class="mbp"><a href="mb/p09.jpg"><img loading="lazy" src="mb/p09.jpg" alt="Page 9"></a><figcaption><b>9.</b> Groomsmen<i class="vi">Phù rể</i></figcaption></figure><figure class="mbp"><a href="mb/p10.jpg"><img loading="lazy" src="mb/p10.jpg" alt="Page 10"></a><figcaption><b>10.</b> Guests<i class="vi">Khách mời</i></figcaption></figure><figure class="mbp"><a href="mb/p11.jpg"><img loading="lazy" src="mb/p11.jpg" alt="Page 11"></a><figcaption><b>11.</b> Reception<i class="vi">Tiệc tối</i></figcaption></figure><figure class="mbp"><a href="mb/p12.jpg"><img loading="lazy" src="mb/p12.jpg" alt="Page 12"></a><figcaption><b>12.</b> Vintage film style, for extra non-traditional photos<i class="vi">Ảnh kiểu film cổ điển, ảnh thêm cho vui</i></figcaption></figure><figure class="mbp"><a href="mb/p13.jpg"><img loading="lazy" src="mb/p13.jpg" alt="Page 13"></a><figcaption><b>13.</b> Videography: documentary, 4:3, natural colour, fun, intimate, dreamy · music: Your Existence (Wonstein) · drink cam, flash stills, photobooth, portrait artist, violinist<i class="vi">Video: phóng sự, khung 4:3, màu tự nhiên, vui, gần gũi, mơ màng · nhạc Your Existence (Wonstein) · drink cam, ảnh flash, photobooth, hoạ sĩ vẽ chân dung, violin</i></figcaption></figure><figure class="mbp"><a href="mb/p14.jpg"><img loading="lazy" src="mb/p14.jpg" alt="Page 14"></a><figcaption><b>14.</b> Key moments 01–07<i class="vi">Khoảnh khắc chính 01–07</i></figcaption></figure><figure class="mbp"><a href="mb/p15.jpg"><img loading="lazy" src="mb/p15.jpg" alt="Page 15"></a><figcaption><b>15.</b> Photo group order · An Lam venue<i class="vi">Thứ tự chụp nhóm · góc An Lam</i></figcaption></figure><figure class="mbp"><a href="mb/p16.jpg"><img loading="lazy" src="mb/p16.jpg" alt="Page 16"></a><figcaption><b>16.</b> Notes for the Nupakachi team<i class="vi">Ghi chú cho team Nupakachi</i></figcaption></figure><figure class="mbp"><a href="mb/p17.jpg"><img loading="lazy" src="mb/p17.jpg" alt="Page 17"></a><figcaption><b>17.</b> Thank you<i class="vi">Cảm ơn</i></figcaption></figure></div>
 </section>
 
-<section>
+<section id="get">
   <h2>What you receive <i class="vi">Bạn nhận được</i></h2>
   <ul>
     <li><b>2 colour demo edits</b> first, so you can choose your colour style<i class="vi">2 bản demo màu trước để bạn chọn tông</i></li>
@@ -126,7 +157,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
   </ul>
 </section>
 
-<section>
+<section id="q">
   <h2>To confirm at our meeting · 2 December, 12pm (Vietnam) <i class="vi">Cần chốt ở buổi họp 12h ngày 02/12</i></h2>
   <ol class="q">
     <li>Family photos before or after the first look?<i class="vi">Chụp gia đình trước hay sau first look?</i><span class="ans"><label><input type="checkbox" id="qc0"><span class="en">Done</span><i class="vi">Đã chốt</i></label><textarea id="qt0" rows="1" placeholder="Answer / Trả lời…"></textarea></span></li>
