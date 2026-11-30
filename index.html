@@ -31,8 +31,15 @@ ul{margin:0;padding-left:20px;display:grid;gap:5px}
 @media(max-width:520px){.kv{grid-template-columns:1fr}.kv dd{margin-bottom:6px}}
 .q li{padding-left:2px}
 .vi{display:block;font-style:italic;font-size:.88em;color:var(--gold);font-weight:400;font-family:var(--fb)} h2 .vi{display:block;margin-top:2px}
+.lang{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:max(12px,env(safe-area-inset-right,0px));display:flex;border:1px solid var(--line);border-radius:999px;background:var(--paper);overflow:hidden;z-index:5}
+.lang button{font:500 13px var(--fb);border:0;background:none;color:var(--mute);padding:6px 12px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--gold);color:#fff}
+html:not(.lv) .vi{display:none!important}
+html.lv .en{display:none!important}
+html.lv .vi{font-style:normal;color:inherit;font-size:1em;font-family:inherit;font-weight:inherit;margin:0}
 footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
-</style></head><body><div class="wrap">
+</style></head><body><div class="lang" role="group" aria-label="Language"><button type="button" id="b-en" aria-pressed="true">English</button><button type="button" id="b-vi" aria-pressed="false">Tiếng Việt</button></div>
+<div class="wrap">
 
 <header>
   <div class="eye">Nupakachi Wedding × Dolinhanh Bridal</div>
@@ -108,4 +115,10 @@ footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
 </section>
 
 <footer>Questions anytime: WhatsApp <b>+84 359 950 588</b> · Dolinhanh team<i class="vi">Cần hỏi gì nhắn WhatsApp +84 359 950 588</i></footer>
-</div></body></html>
+</div><script>
+document.querySelectorAll('.vi').forEach(function(v){var p=v.parentNode;Array.prototype.slice.call(p.childNodes).forEach(function(n){if(n===v)return;if(n.nodeType===3&&!n.textContent.trim())return;var s=document.createElement('span');s.className='en';p.insertBefore(s,n);s.appendChild(n);});});
+function set(l){document.documentElement.classList.toggle('lv',l==='vi');document.documentElement.lang=l;document.getElementById('b-en').setAttribute('aria-pressed',l!=='vi');document.getElementById('b-vi').setAttribute('aria-pressed',l==='vi');try{localStorage.setItem('ar-lang',l)}catch(e){}}
+document.getElementById('b-en').onclick=function(){set('en')};document.getElementById('b-vi').onclick=function(){set('vi')};
+var l='en';try{l=localStorage.getItem('ar-lang')||'en'}catch(e){}set(l);
+</script>
+</body></html>
