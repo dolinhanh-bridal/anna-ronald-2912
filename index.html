@@ -175,7 +175,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
 
 <footer>Questions anytime: WhatsApp <b>+84 359 950 588</b> · Dolinhanh team<i class="vi">Cần hỏi gì nhắn WhatsApp +84 359 950 588</i></footer>
 </div><script>
-document.querySelectorAll('.vi').forEach(function(v){var p=v.parentNode;Array.prototype.slice.call(p.childNodes).forEach(function(n){if(n===v)return;if(n.nodeType===3&&!n.textContent.trim())return;var s=document.createElement('span');s.className='en';p.insertBefore(s,n);s.appendChild(n);});});
+document.querySelectorAll('.vi').forEach(function(v){var p=v.parentNode;Array.prototype.slice.call(p.childNodes).forEach(function(n){if(n===v)return;if(n.nodeType===1&&n.classList.contains('ans'))return;if(n.nodeType===3&&!n.textContent.trim())return;var s=document.createElement('span');s.className='en';p.insertBefore(s,n);s.appendChild(n);});});
 function set(l){document.documentElement.classList.toggle('lv',l==='vi');document.documentElement.lang=l;document.getElementById('b-en').setAttribute('aria-pressed',l!=='vi');document.getElementById('b-vi').setAttribute('aria-pressed',l==='vi');try{localStorage.setItem('ar-lang',l)}catch(e){}}
 document.getElementById('b-en').onclick=function(){set('en')};document.getElementById('b-vi').onclick=function(){set('vi')};
 var l='en';try{l=localStorage.getItem('ar-lang')||'en'}catch(e){}set(l);
